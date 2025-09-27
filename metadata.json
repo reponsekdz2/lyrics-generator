@@ -1,0 +1,7 @@
+{
+  "name": "Lyric Vision AI",
+  "description": "An AI-powered application to generate lyrics for your audio and create visually stunning lyric videos. Upload an audio file, provide a theme, and watch as AI generates lyrics. Customize the output by overlaying lyrics on your own images, videos, or beautiful gradients. With over 50 fonts, extensive color and animation controls, you can craft the perfect visual representation for your music.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
